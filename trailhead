@@ -1,0 +1,6 @@
+#!/bin/bash
+# Get the directory where this wrapper script resides
+DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+
+# Run the python script with the forwarded arguments
+exec python3 "$DIR/trailhead-cli.py" "$@"
